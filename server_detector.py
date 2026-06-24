@@ -1,0 +1,20 @@
+services = {
+    21:"FTP",
+    22:"SSH",
+    23:"TELNET",
+    25:"SMTP",
+    53:"DNS",
+    80:"HTTP",
+    110:"POP3",
+    135:"RPC",
+    139:"NETBIOS",
+    143:"IMAP",
+    443:"HTTPS",
+    445:"SMB",
+    3306:"MYSQL",
+    3389:"RDP",
+    5432:"POSTGRESQL",
+    5900:"VNC",
+    8080:"HTTP-ALT",
+    8443:"HTTPS-ALT"
+}
